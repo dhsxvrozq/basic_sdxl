@@ -1,0 +1,12 @@
+[project]
+name = "generations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.13.0",
+    "diffusers>=0.37.1",
+    "torch>=2.11.0",
+    "transformers>=5.5.1",
+]
